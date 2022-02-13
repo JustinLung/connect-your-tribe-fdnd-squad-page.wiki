@@ -8,13 +8,10 @@ Met behulp van Pen & papier, hebben wij breakdown schetsen gemaakt voor de Tribe
 ### 👹 Shauri
 
 ### 🧙 Justin 
-**Home Page**
 <img width=400 src="https://github.com/JustinLung/connect-your-tribe-fdnd-squad-page/blob/main/docs/schets-home-justin.png?raw=true" alt="Schets van Justin  Home"/>
 
-**Market Page**
 <img width=400 src="https://github.com/JustinLung/connect-your-tribe-fdnd-squad-page/blob/main/docs/schets-markt-justin.png?raw=true" alt="Schets van Justin Markt"/>
 
-**Detail Page**
 <img width=400 src="https://github.com/JustinLung/connect-your-tribe-fdnd-squad-page/blob/main/docs/schets-detail-justin.png?raw=true" alt="Schets van Justin Detail"/>
 
 ## 🦿 Prototype
