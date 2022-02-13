@@ -1,0 +1,1 @@
+We zijn begonnen met een nieuw semester. Hierbij is het belangrijk dat we de data van studenten uit een API gaan halen. Dit was dus een goeie uitdaging geweest. Tijdens de analysefase, zijn wij op het idee gekomen om een soort NFT marktplaats te ontwikkelen aangezien NFT's de nieuwe toekomst is. Na de analyse fase, zijn wij verder gegaan naar de ontwerpfase.
