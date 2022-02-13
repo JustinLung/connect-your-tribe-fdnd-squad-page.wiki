@@ -9,13 +9,13 @@ Met behulp van Pen & papier, hebben wij breakdown schetsen gemaakt voor de Tribe
 
 ### 🧙 Justin 
 **Home Page**
-<img width=800 src="https://github.com/JustinLung/connect-your-tribe-fdnd-squad-page/blob/main/docs/schets-home-justin.png?raw=true" alt="Schets van Justin  Home"/>
+<img width=400 src="https://github.com/JustinLung/connect-your-tribe-fdnd-squad-page/blob/main/docs/schets-home-justin.png?raw=true" alt="Schets van Justin  Home"/>
 
 **Market Page**
-<img width=800 src="https://github.com/JustinLung/connect-your-tribe-fdnd-squad-page/blob/main/docs/schets-markt-justin.png?raw=true" alt="Schets van Justin Markt"/>
+<img width=400 src="https://github.com/JustinLung/connect-your-tribe-fdnd-squad-page/blob/main/docs/schets-markt-justin.png?raw=true" alt="Schets van Justin Markt"/>
 
 **Detail Page**
-<img width=800 src="https://github.com/JustinLung/connect-your-tribe-fdnd-squad-page/blob/main/docs/schets-detail-justin.png?raw=true" alt="Schets van Justin Detail"/>
+<img width=400 src="https://github.com/JustinLung/connect-your-tribe-fdnd-squad-page/blob/main/docs/schets-detail-justin.png?raw=true" alt="Schets van Justin Detail"/>
 
 ## 🦿 Prototype
 Met behulp van figma, hebben wij een prototype gemaakt op basis van de schetsen.
