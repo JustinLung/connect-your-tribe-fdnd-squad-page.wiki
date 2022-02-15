@@ -1,5 +1,14 @@
 **Voordat we waren begonnen met bouwen, hebben wij als team de taken verdeeld. Wij hebben met behulp van Github Projects, een backlog opgesteld waarbij we een aantal user stories hebben opgeschreven voor de developer en de gebruiker van de website. Verder hebben wij ook een aantal requirements opgesteld om de user stories concreet mogelijk op te stellen.**
 
+## 🍦 Vanilla
+Als team hebben wij besproken om dit project met vanilla Javascript aan de gang te gaan, aangezien wij graag onze Javascript skills willen verbeteren.
+
+## 🤘 TribeAPI
+De [Tribe API](https://tribe.api.fdnd.nl/) is ontwikkelt door docenten van de opleiding FDND. Hierbij worden alle studenten van zowel CMD Web Minor en FDND getoond. Hierbij wordt er informatie gegeven voor bijvoorbeeld de namen van een student, een biografie en/of een GitHub Handle. 
+
+Hieronder hebben wij een schets gemaakt voor het weergeven van de member list in een vorm van een ERD (Entitiy Relationship Digram):
+![ERD Image](https://github.com/JustinLung/connect-your-tribe-fdnd-squad-page/blob/main/docs/ERD-tribe-member.jpg?raw=true)
+
 ## 🎁 Taakverdeling
 ### 🐟 Taken van Finn:
 **Build Issues**
