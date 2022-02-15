@@ -3,7 +3,7 @@
 🧭 Navigeer door deze wiki heen.
 - [👀 Analyse]()
 - [🎨 Ontwerp]()
-- [🔨 Bouwen]()
+- [🔨 Bouwen](https://github.com/JustinLung/connect-your-tribe-fdnd-squad-page/wiki/%F0%9F%94%A8-Bouwen)
 - [✨ Testen]()
 
 🧭 Navigeer door deze repository heen.
