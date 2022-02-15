@@ -5,7 +5,7 @@ Met behulp van Pen & papier, hebben wij breakdown schetsen gemaakt voor de Tribe
 
 ### 🐟 Finn
 **Papieren Schets:**
-![Papieren schets van Finn](https://github.com/JustinLung/connect-your-tribe-fdnd-squad-page/blob/main/docs/papieren-schets-finn.png?raw=true)"
+![Papieren schets van Finn](https://github.com/JustinLung/connect-your-tribe-fdnd-squad-page/blob/main/docs/papieren-schets-finn.png?raw=true)
 
 ### 👹 Shauri
 
