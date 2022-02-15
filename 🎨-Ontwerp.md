@@ -4,6 +4,11 @@ Tijdens de ontwerpfase, hebben wij met behulp van pen en papier schetsen gemaakt
 Met behulp van Pen & papier, hebben wij breakdown schetsen gemaakt voor de TribeFDNFT website.
 
 ### 🐟 Finn
+**Papieren Schets:**
+<img width=400 src="https://github.com/JustinLung/connect-your-tribe-fdnd-squad-page/blob/main/docs/papieren-schets-finn.png?raw=true" alt="Papieren schets van Finn"/>
+
+**Figma Prototype:** 
+<img width=400 src="https://github.com/JustinLung/connect-your-tribe-fdnd-squad-page/blob/main/docs/finn-figma.png?raw=true" alt="Prototype van Finn"/>
 
 ### 👹 Shauri
 
