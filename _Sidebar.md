@@ -8,4 +8,4 @@
 ## Other
 - [💻 Code](https://github.com/JustinLung/connect-your-tribe-fdnd-squad-page)
 - [🛑 Issues](https://github.com/JustinLung/connect-your-tribe-fdnd-squad-page/issues)
-[🚧 Github Projects](https://github.com/JustinLung/connect-your-tribe-fdnd-squad-page/projects/1)  
+- [🚧 Github Projects](https://github.com/JustinLung/connect-your-tribe-fdnd-squad-page/projects/1)  
