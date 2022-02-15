@@ -2,6 +2,8 @@
 
 ## 🎁 Taakverdeling
 ### 🐟 Taken van Finn:
+**Build Issues**
+- [👀 Overview Page](https://github.com/JustinLung/connect-your-tribe-fdnd-squad-page/issues/7)
 ### 👿 Taken van Shauri:
 ### 🧙‍♂️ Taken van Justin:
 
