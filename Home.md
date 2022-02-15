@@ -1,7 +1,7 @@
 ✨ Welcome to Connect Your Tribe FDND Squad Page wiki!
 
 🧭 Navigeer door deze wiki heen.
-- [👀 Analyse]()
+- [👀 Analyse](https://github.com/JustinLung/connect-your-tribe-fdnd-squad-page/wiki/%F0%9F%91%80-Analyse)
 - [🎨 Ontwerp]()
 - [🔨 Bouwen](https://github.com/JustinLung/connect-your-tribe-fdnd-squad-page/wiki/%F0%9F%94%A8-Bouwen)
 - [✨ Testen]()
