@@ -5,9 +5,7 @@ Met behulp van Pen & papier, hebben wij breakdown schetsen gemaakt voor de Tribe
 
 ### 🐟 Finn
 **Papieren Schets:**
-<img width=600 src="https://github.com/JustinLung/connect-your-tribe-fdnd-squad-page/blob/main/docs/papieren-schets-finn.png?raw=true" alt="Papieren schets van Finn"/>
-**Figma Prototype:** 
-<img width=600 src="https://github.com/JustinLung/connect-your-tribe-fdnd-squad-page/blob/main/docs/finn-figma.png?raw=true" alt="Prototype van Finn"/>
+![Papieren schets van Finn](https://github.com/JustinLung/connect-your-tribe-fdnd-squad-page/blob/main/docs/papieren-schets-finn.png?raw=true)"
 
 ### 👹 Shauri
 
@@ -24,3 +22,4 @@ Met behulp van figma, hebben wij een prototype gemaakt op basis van de schetsen.
 [🃏 Figma Prototype](https://www.figma.com/file/2H1s32eS5s2nM2zUT3Elvz/Untitled?node-id=0%3A1)
 
 ![prototype-image](https://github.com/JustinLung/connect-your-tribe-fdnd-squad-page/blob/main/docs/prototype-tribefdnft.png?raw=true)
+![Prototype van Finn](https://github.com/JustinLung/connect-your-tribe-fdnd-squad-page/blob/main/docs/finn-figma.png?raw=true)"
