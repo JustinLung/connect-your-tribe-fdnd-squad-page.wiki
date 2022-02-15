@@ -3,9 +3,29 @@
 ## 🎁 Taakverdeling
 ### 🐟 Taken van Finn:
 **Build Issues**
-- [👀 Overview Page](https://github.com/JustinLung/connect-your-tribe-fdnd-squad-page/issues/7)
+- [🙊 About Section #4](https://github.com/JustinLung/connect-your-tribe-fdnd-squad-page/issues/4)
+- [👀 Overview Page #7](https://github.com/JustinLung/connect-your-tribe-fdnd-squad-page/issues/7)
+
+**Documentation Issues**
+- [🚀 Readme #8](https://github.com/JustinLung/connect-your-tribe-fdnd-squad-page/issues/8)
+- [🔖 Wiki #9](https://github.com/JustinLung/connect-your-tribe-fdnd-squad-page/issues/9)
+
 ### 👿 Taken van Shauri:
+**Build Issues**
+- [🗿 Detail Page #6](https://github.com/JustinLung/connect-your-tribe-fdnd-squad-page/issues/6)
+- [🦸‍♂️ Hero Section #1](https://github.com/JustinLung/connect-your-tribe-fdnd-squad-page/issues/1)
+**Documentation Issues**
+- [🚀 Readme #8](https://github.com/JustinLung/connect-your-tribe-fdnd-squad-page/issues/8)
+- [🔖 Wiki #9](https://github.com/JustinLung/connect-your-tribe-fdnd-squad-page/issues/9)
+
 ### 🧙‍♂️ Taken van Justin:
+**Build Issues**
+- [👣 Footer #5](https://github.com/JustinLung/connect-your-tribe-fdnd-squad-page/issues/5)
+- [💀 Header #2](https://github.com/JustinLung/connect-your-tribe-fdnd-squad-page/issues/2)
+- [💹 Market Section #3](https://github.com/JustinLung/connect-your-tribe-fdnd-squad-page/issues/3)
+**Documentation Issues**
+- [🚀 Readme #8](https://github.com/JustinLung/connect-your-tribe-fdnd-squad-page/issues/8)
+- [🔖 Wiki #9](https://github.com/JustinLung/connect-your-tribe-fdnd-squad-page/issues/9)
 
 ## 👩‍💻 Code Conventions
 ****Als team, hebben wij een aantal code conventies opgesteld voor het schrijven van HTML, CSS & Javascript. Hieronder staat een lijst van alle opgestelde conventies.****
