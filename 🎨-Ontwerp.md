@@ -1,7 +1,7 @@
 Tijdens de ontwerpfase, hebben wij met behulp van pen en papier schetsen gemaakt voor de squad page. Ook hebben wij hierbij een prototype gemaakt met behulp van Figma. Verder hebben wij ook een wireflow getekend waarbij de flow van navigatie beter geschetst wordt.
 
 ## ✍️ Schetsen 
-Met behulp van Pen & papier, hebben wij breakdown schetsen gemaakt voor de TribeFDNFT website.
+Met behulp van Pen & papier, hebben wij een paar breakdown schetsen gemaakt voor de TribeFDNFT website. In de breakdown schetsen, worden bepaalde HTML elementen getoond die we in het echte project gaan gebruiken. Ook wordt de flow van navigatie weergegeven. 
 
 ### 🐟 Finn
 **Papieren Schets:**
