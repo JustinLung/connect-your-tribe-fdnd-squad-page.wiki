@@ -24,3 +24,5 @@ Met behulp van figma, hebben wij een prototype gemaakt op basis van de schetsen.
 <img width=400 src="https://github.com/JustinLung/connect-your-tribe-fdnd-squad-page/blob/main/docs/prototype-tribefdnft.png?raw=true" alt="prototype-image"/>
 
 <img width=400 src="https://github.com/JustinLung/connect-your-tribe-fdnd-squad-page/blob/main/docs/finn-figma.png?raw=true" alt="Prototype van Finn"/>
+
+Na de ontwerpfase, zijn wij verder gegaan naar de bouwfase. op de [🔨 Bouwen](https://github.com/JustinLung/connect-your-tribe-fdnd-squad-page/wiki/%F0%9F%94%A8-Bouwen) pagina, wordt er verteld hoe wij te werk zijn gegaan.
