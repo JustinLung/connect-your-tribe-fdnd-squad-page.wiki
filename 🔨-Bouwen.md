@@ -4,7 +4,7 @@
 Als team hebben wij besproken om dit project met vanilla Javascript aan de gang te gaan, aangezien wij graag onze Javascript skills willen verbeteren.
 
 ## 🤘 TribeAPI
-De [Tribe API](https://tribe.api.fdnd.nl/) is ontwikkelt door docenten van de opleiding FDND. Hierbij worden alle studenten van zowel CMD Web Minor en FDND getoond. Hierbij wordt er informatie gegeven voor bijvoorbeeld de namen van een student, een biografie en/of een GitHub Handle. 
+De [Tribe API](https://tribe.api.fdnd.nl/) is ontwikkelt door docenten van de opleiding FDND. Hierbij worden alle studenten van zowel CMD Web Minor en FDND getoond in de vorm van JSON-data. Hierbij wordt er informatie gegeven voor bijvoorbeeld de namen van een student, een biografie en/of een GitHub Handle. 
 
 Hieronder hebben wij een schets gemaakt voor het weergeven van de member list in een vorm van een ERD (Een Entity van een Entitiy Relationship Digram):
 
