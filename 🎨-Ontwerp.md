@@ -4,11 +4,10 @@ Tijdens de ontwerpfase, hebben wij met behulp van pen en papier schetsen gemaakt
 Met behulp van Pen & papier, hebben wij een paar breakdown schetsen gemaakt voor de TribeFDNFT website. In de breakdown schetsen, worden bepaalde HTML elementen getoond die we in het echte project gaan gebruiken. Ook wordt de flow van navigatie weergegeven. 
 
 ### 🐟 Finn
-**Papieren Schets:**
-
 <img width=400 src="https://github.com/JustinLung/connect-your-tribe-fdnd-squad-page/blob/main/docs/papieren-schets-finn.png?raw=true" alt="Papieren schets van Finn"/>
 
 ### 👹 Shauri
+<img width=400 src="https://github.com/JustinLung/connect-your-tribe-fdnd-squad-page/blob/main/docs/papieren-schets-shauri.png?raw=true" alt="Schets van Shauri"/>
 
 ### 🧙 Justin 
 <img width=400 src="https://github.com/JustinLung/connect-your-tribe-fdnd-squad-page/blob/main/docs/schets-home-justin.png?raw=true" alt="Schets van Justin  Home"/>
